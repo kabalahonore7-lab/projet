@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honoré Kabala</title>
+    <!-- Bootstrap 5 CSS -->
+     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+        .hero-section {
+            padding: 7rem 0 5rem 0;
+        }
+        .project-card, .skill-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .project-card:hover, .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+        .timeline-line {
+            position: relative;
+            border-left: 3px solid #0d6efd;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV BAR / HEADER -->
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-body-tertiary border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">HK Dev</a>
+            <!-- Bouton Mode Sombre / Mode Normal -->
+                    
+                        <button id="themeModeToggle" class="btn btn-outline-primary rounded-pill d-flex align-items-center gap-2">
+                            <i id="themeToggleIcon" class="bi bi-moon-stars-fill"></i>
+                            <span id="themeToggleText">Mode sombre </span>
+                        </button>
+                    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiences">Expériences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+                    <li class="nav-item"><a class="nav-link me-3" href="#contact">Contact</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="profil" class="hero-section bg-body-secondary ">
+        <div class="container">
+            <div class="row align-items-center g-5 text-center text-md-start">
+                <div class="col-md-8">
+                    <h1 class="display-4 fw-bold">Honoré Kabala Kabala</h1>
+                    <p class="lead text-primary fw-semibold fs-4">Ingénieur en Informatique de Gestion &amp; Développeur Web Full Stack</p>
+                    <p class="text-body-secondary">
+                        Passionné par les technologies numériques et l'innovation. Expérimenté dans le développement d'applications web, la gestion de bases de données, la formation professionnelle et la transformation digitale Capable de concevoir des solutions informatiques performantes répondant aux besoins des organisations modernes.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start mt-4">
+                        
+                        <a href="#contact" class="btn btn-primary btn-lg px-4">Me contacter</a>
+                        <!-- Référence explicite au fichier demandé -->
+                        <a href="cv kabala kabala developpeur full stack web.pdf" download class="btn btn-outline-primary btn-lg px-4">
+                            <i class="bi bi-download me-2"></i>Télécharger le CV
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+            <img src="8J0A9192.jpg" style="height: 350px; width: 100%;" alt="photo" srcset="">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- FORMATION & INFORMATIONS -->
+    <section class="container mb-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card h-100 p-4 shadow-sm border-0 bg-body-tertiary">
+                    <h3 class="fw-bold border-bottom pb-2 mb-3"><i class="bi bi-mortarboard-fill text-primary me-2"></i>Formations</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-3">
+                            <h5 class="fw-bold mb-0">Licencié en Informatique de Gestion</h5>
+                            <span class="text-muted">Institut Supérieur d'Informatique Chaminade (I.S.I.C)</span>
+                        </li>
+                        <li>
+                            <h5 class="fw-bold mb-0">Diplôme d'État en Pédagogie Générale</h5>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 p-4 shadow-sm border-0 bg-body-tertiary">
+                    <h3 class="fw-bold border-bottom pb-2 mb-3"><i class="bi bi-info-circle-fill text-primary me-2"></i>Informations générales</h3>
+                    <div class="row">
+                        <div class="col-6 mb-2"><strong>Localisation :</strong> Kinshasa</div>
+                        <div class="col-6 mb-2"><strong>Langues :</strong> Français, Anglais, Lingala</div>
+                        <div class="col-12"><strong>Bureautique :</strong> Excel, Word, Access, PowerPoint</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="container mb-5 py-3">
+        <h2 class="fw-bold text-center mb-4">Mes Compétences</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center border-0 bg-body-tertiary skill-card">
+                    <i class="bi bi-code-slash text-primary display-5 mb-3"></i>
+                    <h4 class="fw-bold card-title">Développement Web</h4>
+                    <p class="text-muted">PHP, HTML, CSS, JavaScript, Framework Laravel, Bootstrap</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center border-0 bg-body-tertiary skill-card">
+                    <i class="bi bi-database-fill text-primary display-5 mb-3"></i>
+                    <h4 class="fw-bold card-title">Bases de Données</h4>
+                    <p class="text-muted">MySQL, Conception et modélisation de bases de données[cite: 3]</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-4 text-center border-0 bg-body-tertiary skill-card">
+                    <i class="bi bi-megaphone-fill text-primary display-5 mb-3"></i>
+                    <h4 class="fw-bold card-title">Marketing &amp; Outils</h4>
+                    <p class="text-muted">Marketing Digital, Community Management, Git &amp; GitHub, VS Code, XAMPP, API REST</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- COMPÉTENCES PERSONNELLES -->
+        <div class="row g-3 mt-4 justify-content-center">
+            <div class="col-10 text-center">
+                <h4 class="fw-bold mb-3">Compétences Personnelles &amp; Soft Skills</h4>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Community Manager</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Marketing Digital</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Leadership &amp; Gestion d'équipe</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Communication &amp; Coaching[cite: 3]</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Adaptabilité &amp; Résolution de problèmes</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Sens de l'organisation</span>
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">Coach en développement personnel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCES PROFESSIONNELLES -->
+    <section id="experiences" class="container mb-5 py-3">
+        <h2 class="fw-bold text-center mb-4">Expérience Professionnelle</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <div class="timeline-line">
+                    <!-- Expérience 1 -->
+                    <div class="mb-5 position-relative">
+                        <span class="badge bg-primary mb-2">Depuis 2023 - 2026</span>
+                        <h4 class="fw-bold mb-0">Manager et formateur</h4>
+                        <p class="text-muted fw-semibold mb-2">Academy Training</p>
+                        <ul class="text-body-secondary mb-0">
+                            <li>Gestion de projets informatiques et analyse des systèmes d'information.</li>
+                            <li>Formation, coaching professionnel et leadership technologique.</li>
+                            <li>Résolution de problèmes techniques et travail en équipe.</li>
+                        </ul>
+                    </div>
+                    <!-- Expérience 2 -->
+                    <div class="mb-4 position-relative">
+                        <span class="badge bg-secondary mb-2">Depuis 2024 - 2026</span>
+                        <h4 class="fw-bold mb-0">Développeur Web</h4>
+                        <p class="text-muted fw-semibold mb-2">Attraction Tech</p>
+                        <p class="text-body-secondary mb-0">
+                            Mise en place et développement complet d'architectures web robustes et interactives. Réalisation de solutions de gestion numérique adaptées aux flux d'activités des entreprises.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS & RÉALISATIONS -->
+    <section id="projets" class="bg-body-tertiary py-5 mb-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Projets &amp; Réalisations</h2>
+            <div class="row g-4">
+                <!-- StockMaster -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Projet Réalisé</span>
+                            <h4 class="fw-bold card-title">StockMaster</h4>
+                            <p class="card-text text-muted">Une application web complète et robuste dédiée à la gestion de stock et au point de vente pour optimiser les commerces</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Site d'actualité -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Projet Réalisé</span>
+                            <h4 class="fw-bold card-title">Site Web d'Actualité</h4>
+                            <p class="card-text text-muted">Plateforme web de diffusion d'informations en temps réel avec un tableau de bord d'administration.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gestion Scolaire -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Projet Réalisé</span>
+                            <h4 class="fw-bold card-title">Gestion Scolaire</h4>
+                            <p class="card-text text-muted">Application web complète pour le suivi des dossiers des élèves, de la facturation et du corps enseignant.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gestion des Patients -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Projet Réalisé</span>
+                            <h4 class="fw-bold card-title">Gestion des Patients</h4>
+                            <p class="card-text text-muted">Système de gestion médicale pour cliniques permettant le suivi médical et la prise de rendez-vous.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Gestion des ressources humaines -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm project-card">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Projet Réalisé</span>
+                            <h4 class="fw-bold card-title">Gestion des RH</h4>
+                            <p class="card-text text-muted">Module interne pour la gestion de la paie, le suivi du personnel et l'évaluation des compétences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & RÉFÉRENCES -->
+    <section id="contact" class="container mb-5 py-3">
+        <h2 class="fw-bold text-center mb-4">Me Contacter &amp; Références</h2>
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-5">
+                <div class="card p-4 border-0 bg-body-tertiary h-100 shadow-sm">
+                    <h4 class="fw-bold mb-3">Mes coordonnées</h4>
+                    <p class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Kinshasa, RDC</p>
+                    <p class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+243855125773" class="text-decoration-none text-body">+243 85 5125 773</a></p>
+                    <p class="mb-3"><i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:kabalahonore7@gmail.com" class="text-decoration-none text-body">kabalahonore7@gmail.com</a></p>
+                    
+                    <h5 class="fw-bold mt-4 mb-2">Suivez nos structures :</h5>
+                    <ul class="list-unstyled small text-muted">
+                        <li><strong>Academy Training :</strong> Page Facebook &amp; Contact</li>
+                        <li><strong>Attraction Tech :</strong> Page Facebook</li>
+                        <li><strong>Contact Référence :</strong> +243 854 431 097</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-7">
+                <div class="card p-4 border-0 bg-body-tertiary h-100 shadow-sm">
+                    <h4 class="fw-bold mb-3">Laisser un message</h4>
+                    <form onsubmit="event.preventDefault(); alert('Message envoyé !');">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Votre nom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Votre e-mail" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="4" placeholder="Votre projet ou proposition..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary w-100">Envoyer</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 border-top text-center text-muted bg-body-tertiary">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Honoré Kabala. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- SCRIPT DE BASCULEMENT DE MODE (SOMBRE / NORMAL) -->
+    <script>
+        const themeModeToggle = document.getElementById('themeModeToggle');
+        const themeToggleIcon = document.getElementById('themeToggleIcon');
+        const themeToggleText = document.getElementById('themeToggleText');
+        const htmlElement = document.documentElement;
+
+        themeModeToggle.addEventListener('click', () => {
+            const currentTheme = htmlElement.getAttribute('data-bs-theme');
+            
+            if (currentTheme === 'light') {
+                htmlElement.setAttribute('data-bs-theme', 'dark');
+                themeToggleIcon.className = 'bi bi-sun-fill text-warning';
+                themeToggleText.textContent = 'Mode Normal';
+                themeModeToggle.classList.replace('btn-outline-primary', 'btn-outline-warning');
+            } else {
+                htmlElement.setAttribute('data-bs-theme', 'light');
+                themeToggleIcon.className = 'bi bi-moon-stars-fill';
+                themeToggleText.textContent = 'Mode Sombre';
+                themeModeToggle.classList.replace('btn-outline-warning', 'btn-outline-primary');
+            }
+        });
+    </script>
+</body>
+</html>
